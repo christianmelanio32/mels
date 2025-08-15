@@ -1,0 +1,23 @@
+START
+
+    PlaceOrder()
+
+    if order == "ChickenJoy" then
+    ConfirmOrder()
+    else
+
+    if order == "HappyMeal" then
+    ConfirmOrder()
+    else
+        GO TO ConfirmOrder()
+    ENDIF
+    ENDIF
+
+    AskAdditionalOrder()
+
+    if additionalOrder == true then
+    ConfirmOrder()
+    ENDIF
+
+    DispatchOrder()
+    ENDIF
